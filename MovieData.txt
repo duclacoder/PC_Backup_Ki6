@@ -1,0 +1,167 @@
+{
+  "title": "The Dark Knight",
+  "description": "Batman đối đầu Joker trong cuộc chiến bảo vệ thành phố Gotham.",
+  "durationMin": 152,
+  "director": "Danny Boyle",
+  "actor": ["Christian Bale", "Heath Ledger", "Aaron Eckhart"],
+  "producer": "Andrew Macdonald",
+  "releasedDate": "2025-06-23",
+  "version": "_2D",
+  "startedDate": "2025-06-24",
+  "endedDate": "2025-07-24",
+  "trailer": "https://www.youtube.com/watch?v=EXeTwQWrcwY",
+  "poster": "https://firebasestorage.googleapis.com/v0/b/swp391-2004.appspot.com/o/Movie-Images%2FThe%20Dark%20Knight.jpg?alt=media&token=61f60e5a-3341-4e82-9ac4-58369cd5a6a4",
+  "banner": "https://wallpapercat.com/w/full/b/0/8/37797-3840x2160-desktop-4k-the-dark-knight-wallpaper-image.jpg",
+  "ageRestriction": 16,
+  "averageRating": 4.8,
+  "roomName": "Room 1",
+  "types": ["Action", "Thriller"],
+  "showTimes": [
+    "2025-06-24 13:00",
+    "2025-06-24 15:47",
+    "2025-06-24 18:34",
+    "2025-06-24 21:21",
+    "2025-06-25 00:08",
+    "2025-06-25 02:55"
+  ]
+}
+
+{
+  "title": "Inception",
+  "description": "Một nhóm đánh cắp thông tin bằng cách xâm nhập vào giấc mơ, nhưng nhiệm vụ lần này là cấy ý tưởng.",
+  "durationMin": 148,
+  "director": "Danny Boyle",
+  "actor": ["Leonardo DiCaprio", "Joseph Gordon-Levitt", "Elliot Page"],
+  "producer": "Andrew Macdonald",
+  "releasedDate": "2025-06-26",
+  "version": "_2D",
+  "startedDate": "2025-06-27",
+  "endedDate": "2025-07-27",
+  "trailer": "https://www.youtube.com/watch?v=YoHD9XEInc0",
+  "poster": "https://firebasestorage.googleapis.com/v0/b/swp391-2004.appspot.com/o/Movie-Images%2FInception.jpg?alt=media&token=c3588160-4a24-45fe-8ebe-e88f8f527387",
+  "banner": "https://getwallpapers.com/wallpaper/full/3/c/f/1109789-new-inception-wallpaper-1920x1080.jpg",
+  "ageRestriction": 16,
+  "averageRating": 4.8,
+  "roomName": "Room 1",
+  "types": ["Action", "Scifi"],
+  "showTimes": [
+    "2025-06-27 14:00",
+    "2025-06-27 16:43",
+    "2025-06-27 19:26",
+    "2025-06-27 22:09",
+    "2025-06-28 00:52",
+    "2025-06-28 03:35"
+  ]
+}
+
+{
+  "title": "The Matrix",
+  "description": "Một hacker phát hiện ra thế giới là mô phỏng máy tính và phải đối đầu với hệ thống kiểm soát con người.",
+  "durationMin": 136,
+  "director": "Danny Boyle",
+  "actor": ["Keanu Reeves", "Laurence Fishburne", "Carrie-Anne Moss"],
+  "producer": "Andrew Macdonald",
+  "releasedDate": "2025-06-27",
+  "version": "_2D",
+  "startedDate": "2025-06-28",
+  "endedDate": "2025-07-28",
+  "trailer": "https://www.youtube.com/watch?v=vKQi3bBA1y8",
+  "poster": "https://firebasestorage.googleapis.com/v0/b/swp391-2004.appspot.com/o/Movie-Images%2FThe%20Matrix.jpg?alt=media&token=7f933bac-c52d-4622-a04e-ace626d90054",
+  "banner": "https://wallpapercat.com/w/full/c/c/f/47840-3840x2160-desktop-4k-the-matrix-resurrections-wallpaper.jpg",
+  "ageRestriction": 16,
+  "averageRating": 4.7,
+  "roomName": "Room 2",
+  "types": ["Action", "Scifi"],
+  "showTimes": [
+    "2025-06-28 15:00",
+    "2025-06-28 17:31",
+    "2025-06-28 20:02",
+    "2025-06-28 22:33",
+    "2025-06-29 01:04",
+    "2025-06-29 03:35"
+  ]
+}
+
+{
+  "title": "Pulp Fiction",
+  "description": "Câu chuyện đan xen giữa các nhân vật tội phạm trong thế giới ngầm của Los Angeles.",
+  "durationMin": 154,
+  "director": "Danny Boyle",
+  "actor": ["John Travolta", "Samuel L. Jackson", "Uma Thurman"],
+  "producer": "Andrew Macdonald",
+  "releasedDate": "2025-06-24",
+  "version": "_2D",
+  "startedDate": "2025-06-25",
+  "endedDate": "2025-07-25",
+  "trailer": "https://www.youtube.com/watch?v=s7EdQ4FqbhY",
+  "poster": "https://firebasestorage.googleapis.com/v0/b/swp391-2004.appspot.com/o/Movie-Images%2FPulp%20Fiction.jpg?alt=media&token=5dc5fcca-b249-4ad0-b0d5-38da7ba7003a",
+  "banner": "https://images6.alphacoders.com/112/thumb-1920-1125900.jpg",
+  "ageRestriction": 18,
+  "averageRating": 4.7,
+  "roomName": "Room 2",
+  "types": ["Drama"],
+  "showTimes": [
+    "2025-06-25 14:00",
+    "2025-06-25 16:49",
+    "2025-06-25 19:38",
+    "2025-06-25 22:27",
+    "2025-06-26 01:16",
+    "2025-06-26 04:05"
+  ]
+}
+
+{
+  "title": "M3GAN 2.0",
+  "description": "Mẫu robot AI mới đáng sợ hơn bao giờ hết quay lại để thực hiện nhiệm vụ.",
+  "durationMin": 100,
+  "director": "Gerard Johnstone",
+  "actor": ["Allison Williams", "Violet McGraw"],
+  "producer": "James Wan",
+  "releasedDate": "2025-06-19",
+  "version": "_2D",
+  "startedDate": "2025-06-20",
+  "endedDate": "2025-07-20",
+  "trailer": "https://www.youtube.com/watch?v=ek7XNYoCpAM",
+  "poster": "https://iguov8nhvyobj.vcdn.cloud/media/catalog/product/cache/1/image/c5f0a1eff4c394a251036189ccddaacd/m/g/mg2_mainposter_400x633.jpg",
+  "banner": "https://i.ytimg.com/vi/DTAYuj8K7YE/maxresdefault.jpg",
+  "ageRestriction": 16,
+  "averageRating": 4.3,
+  "roomName": "Room 1",
+  "types": ["Horror", "SciFi"],
+  "showTimes": [
+    "2025-06-21 19:30",
+    "2025-06-21 21:25",
+    "2025-06-21 23:20",
+    "2025-06-22 01:15",
+    "2025-06-22 03:10",
+    "2025-06-22 05:05"
+  ]
+}
+
+{
+  "title": "F1®",
+  "description": "Câu chuyện về tốc độ, đam mê và những tay đua công thức 1 huyền thoại.",
+  "durationMin": 115,
+  "director": "Joseph Kosinski",
+  "actor": ["Brad Pitt", "Damson Idris"],
+  "producer": "Jerry Bruckheimer",
+  "releasedDate": "2025-06-22",
+  "version": "_2D",
+  "startedDate": "2025-06-23",
+  "endedDate": "2025-07-23",
+  "trailer": "https://www.youtube.com/watch?v=YwB1w3V5V3I",
+  "poster": "https://iguov8nhvyobj.vcdn.cloud/media/catalog/product/cache/1/image/c5f0a1eff4c394a251036189ccddaacd/p/o/poster_f1_6_1_.jpg",
+  "banner": "https://sm.ign.com/ign_nordic/news/b/brad-pitts/brad-pitts-f1-movie-gets-new-poster-alongside-confirmed-summ_sksr.jpg",
+  "ageRestriction": 13,
+  "averageRating": 4.2,
+  "roomName": "Room 2",
+  "types": ["Action", "Drama"],
+  "showTimes": [
+    "2025-06-23 15:00",
+    "2025-06-23 17:10",
+    "2025-06-23 19:20",
+    "2025-06-23 21:30",
+    "2025-06-23 23:40",
+    "2025-06-24 01:50"
+  ]
+}
